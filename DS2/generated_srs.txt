@@ -1,0 +1,35 @@
+1. Functional Requirements (Rule-Based)
+
+FR-028 [Functional]: The system shall associate each ServiceRequest with an SLA and enforce SLA-governed handling of the request.  (Rule: RG_SLA_ASSOCIATION)
+FR-029 [Functional]: The system shall compute and expose the SLA breach risk for each ServiceRequest based on its deadline and the governing SLA resolution time.  (Rule: RG_SLA_BREACH_RISK)
+FR-030 [Functional]: The system shall assign exactly one PriorityLevel to each ServiceRequest and use it to guide request processing order.  (Rule: RG_PRIORITY_ASSIGNMENT)
+
+2. Data Dictionary Requirements (Baseline)
+
+FR-001 [Functional]: The system shall store and manage Customer information.
+FR-002 [Functional]: The system shall store and manage PriorityLevel information.
+FR-003 [Functional]: The system shall store and manage SLA information.
+FR-004 [Functional]: The system shall store and manage ServiceAgent information.
+FR-005 [Functional]: The system shall store and manage ServiceCategory information.
+FR-006 [Functional]: The system shall store and manage ServiceRequest information.
+FR-007 [Functional]: The system shall record agentId as an attribute of ServiceAgent.
+FR-008 [Functional]: The system shall record availabilityStatus as an attribute of ServiceAgent.
+FR-009 [Functional]: The system shall record categoryId as an attribute of ServiceCategory.
+FR-010 [Functional]: The system shall record createdAt as an attribute of ServiceRequest.
+FR-011 [Functional]: The system shall record customerId as an attribute of Customer.
+FR-012 [Functional]: The system shall record deadlineAt as an attribute of ServiceRequest.
+FR-013 [Functional]: The system shall record description as an attribute of ServiceRequest.
+FR-014 [Functional]: The system shall record email as an attribute of Customer.
+FR-015 [Functional]: The system shall record fullName as an attribute of Customer.
+FR-016 [Functional]: The system shall record name as an attribute of ServiceCategory.
+FR-017 [Functional]: The system shall record priorityCode as an attribute of PriorityLevel.
+FR-018 [Functional]: The system shall record priorityRank as an attribute of PriorityLevel.
+FR-019 [Functional]: The system shall record requestId as an attribute of ServiceRequest.
+FR-020 [Functional]: The system shall record resolutionTimeHours as an attribute of SLA.
+FR-021 [Functional]: The system shall record slaId as an attribute of SLA.
+FR-022 [Functional]: The system shall record status as an attribute of ServiceRequest.
+FR-023 [Functional]: The system shall maintain the relationship assignedTo between ServiceRequest and ServiceAgent.
+FR-024 [Functional]: The system shall maintain the relationship classifiedAs between ServiceRequest and ServiceCategory.
+FR-025 [Functional]: The system shall maintain the relationship governedBySLA between ServiceRequest and SLA.
+FR-026 [Functional]: The system shall maintain the relationship hasPriority between ServiceRequest and PriorityLevel.
+FR-027 [Functional]: The system shall maintain the relationship submittedBy between ServiceRequest and Customer.

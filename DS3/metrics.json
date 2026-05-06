@@ -1,0 +1,12 @@
+{
+  "dataset_id": "DS3",
+  "domain": "Service Governance (Workflow & Department Routing)",
+  "timestamp": "2026-03-09T14:13:00.591726+00:00",
+  "requirements_count": 35,
+  "trace_links_count": 35,
+  "rule_based_count": 2,
+  "baseline_count": 33,
+  "system_ontology_file": "F:\\onto2srs\\outputs\\DS3\\ontology.owl",
+  "merged_ontology_file": "F:\\onto2srs\\outputs\\DS3\\merged.owl",
+  "dataset_folder": "F:\\onto2srs\\datasets\\DS3"
+}

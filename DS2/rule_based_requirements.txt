@@ -1,0 +1,4 @@
+Rule-Based Functional Requirements
+
+FR-028 [Functional]: The system shall associate each ServiceRequest with exactly one SLA.  (Rule: RG_SLA_ASSOCIATION)  (Rule: RG_SLA_ASSOCIATION)
+FR-029 [Functional]: The system shall assign exactly one PriorityLevel to each ServiceRequest.  (Rule: RG_PRIORITY_ASSIGNMENT)  (Rule: RG_PRIORITY_ASSIGNMENT)

@@ -1,0 +1,59 @@
+1. Functional Requirements (Rule-Based)
+
+FR-048 [Functional]: The system shall associate each ServiceRequest with an SLA and enforce SLA-governed handling of the request.  (Rule: RG_SLA_ASSOCIATION)
+FR-049 [Functional]: The system shall compute and expose the SLA breach risk for each ServiceRequest based on its deadline and the governing SLA resolution time.  (Rule: RG_SLA_BREACH_RISK)
+FR-050 [Functional]: The system shall assign exactly one PriorityLevel to each ServiceRequest and use it to guide request processing order.  (Rule: RG_PRIORITY_ASSIGNMENT)
+FR-051 [Functional]: The system shall ensure each ServiceRequest is validated against its associated ComplianceRule(s) before closure or fulfillment.  (Rule: RC_COMPLIANCE_LINKING)
+FR-052 [Functional]: The system shall maintain an AuditTrail for each ServiceRequest, capturing key lifecycle actions and state changes.  (Rule: RA_AUDIT_TRAIL_PER_REQUEST)
+FR-053 [Functional]: The system shall record each AuditEvent into an AuditTrail, including event type and timestamp for traceability and accountability.  (Rule: RA_AUDIT_EVENT_RECORDING)
+FR-054 [Functional]: The system shall trigger an EscalationEvent when escalation conditions are met (e.g., SLA breach risk or overdue requests).  (Rule: RE_ESCALATION_TRIGGER)
+
+2. Data Dictionary Requirements (Baseline)
+
+FR-001 [Functional]: The system shall store and manage AuditEvent information.
+FR-002 [Functional]: The system shall store and manage AuditTrail information.
+FR-003 [Functional]: The system shall store and manage ComplianceRule information.
+FR-004 [Functional]: The system shall store and manage Customer information.
+FR-005 [Functional]: The system shall store and manage EscalationEvent information.
+FR-006 [Functional]: The system shall store and manage EscalationPolicy information.
+FR-007 [Functional]: The system shall store and manage PriorityLevel information.
+FR-008 [Functional]: The system shall store and manage SLA information.
+FR-009 [Functional]: The system shall store and manage ServiceAgent information.
+FR-010 [Functional]: The system shall store and manage ServiceRequest information.
+FR-011 [Functional]: The system shall record agentId as an attribute of ServiceAgent.
+FR-012 [Functional]: The system shall record auditId as an attribute of AuditTrail.
+FR-013 [Functional]: The system shall record availabilityStatus as an attribute of ServiceAgent.
+FR-014 [Functional]: The system shall record createdAt as an attribute of ServiceRequest.
+FR-015 [Functional]: The system shall record customerId as an attribute of Customer.
+FR-016 [Functional]: The system shall record deadlineAt as an attribute of ServiceRequest.
+FR-017 [Functional]: The system shall record description as an attribute of ServiceRequest.
+FR-018 [Functional]: The system shall record email as an attribute of Customer.
+FR-019 [Functional]: The system shall record escalationId as an attribute of EscalationEvent.
+FR-020 [Functional]: The system shall record eventId as an attribute of AuditEvent.
+FR-021 [Functional]: The system shall record eventType as an attribute of AuditEvent.
+FR-022 [Functional]: The system shall record fullName as an attribute of Customer.
+FR-023 [Functional]: The system shall record policyId as an attribute of EscalationPolicy.
+FR-024 [Functional]: The system shall record policyName as an attribute of EscalationPolicy.
+FR-025 [Functional]: The system shall record priorityCode as an attribute of PriorityLevel.
+FR-026 [Functional]: The system shall record priorityRank as an attribute of PriorityLevel.
+FR-027 [Functional]: The system shall record reason as an attribute of EscalationEvent.
+FR-028 [Functional]: The system shall record requestId as an attribute of ServiceRequest.
+FR-029 [Functional]: The system shall record resolutionTimeHours as an attribute of SLA.
+FR-030 [Functional]: The system shall record ruleId as an attribute of ComplianceRule.
+FR-031 [Functional]: The system shall record slaId as an attribute of SLA.
+FR-032 [Functional]: The system shall record statement as an attribute of ComplianceRule.
+FR-033 [Functional]: The system shall record status as an attribute of ServiceRequest.
+FR-034 [Functional]: The system shall record timestamp as an attribute of AuditEvent.
+FR-035 [Functional]: The system shall record title as an attribute of ComplianceRule.
+FR-036 [Functional]: The system shall record triggeredAt as an attribute of EscalationEvent.
+FR-037 [Functional]: The system shall maintain the relationship appliesPolicy between SLA and EscalationPolicy.
+FR-038 [Functional]: The system shall maintain the relationship assignedTo between ServiceRequest and ServiceAgent.
+FR-039 [Functional]: The system shall maintain the relationship governedBySLA between ServiceRequest and SLA.
+FR-040 [Functional]: The system shall maintain the relationship hasAuditTrail between ServiceRequest and AuditTrail.
+FR-041 [Functional]: The system shall maintain the relationship hasPriority between ServiceRequest and PriorityLevel.
+FR-042 [Functional]: The system shall maintain the relationship mustComplyWith between ServiceRequest and ComplianceRule.
+FR-043 [Functional]: The system shall maintain the relationship performedBy between AuditEvent and ServiceAgent.
+FR-044 [Functional]: The system shall maintain the relationship recordsEvent between AuditTrail and AuditEvent.
+FR-045 [Functional]: The system shall maintain the relationship submittedBy between ServiceRequest and Customer.
+FR-046 [Functional]: The system shall maintain the relationship triggeredBy between EscalationEvent and ServiceRequest.
+FR-047 [Functional]: The system shall maintain the relationship triggersEscalation between ServiceRequest and EscalationEvent.

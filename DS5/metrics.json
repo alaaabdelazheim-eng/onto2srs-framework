@@ -1,0 +1,12 @@
+{
+  "dataset_id": "DS5",
+  "domain": "Service Governance (Composite: Compliance, Audit, Escalation)",
+  "timestamp": "2026-03-09T14:13:04.091452+00:00",
+  "requirements_count": 54,
+  "trace_links_count": 54,
+  "rule_based_count": 7,
+  "baseline_count": 47,
+  "system_ontology_file": "F:\\onto2srs\\outputs\\DS5\\ontology.owl",
+  "merged_ontology_file": "F:\\onto2srs\\outputs\\DS5\\merged.owl",
+  "dataset_folder": "F:\\onto2srs\\datasets\\DS5"
+}

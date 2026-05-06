@@ -1,0 +1,24 @@
+1. Functional Requirements (Rule-Based)
+
+No rule-based functional requirements were generated for this dataset.
+
+2. Data Dictionary Requirements (Baseline)
+
+FR-001 [Functional]: The system shall store and manage Customer information.
+FR-002 [Functional]: The system shall store and manage ServiceAgent information.
+FR-003 [Functional]: The system shall store and manage ServiceCategory information.
+FR-004 [Functional]: The system shall store and manage ServiceRequest information.
+FR-005 [Functional]: The system shall record agentId as an attribute of ServiceAgent.
+FR-006 [Functional]: The system shall record availabilityStatus as an attribute of ServiceAgent.
+FR-007 [Functional]: The system shall record categoryId as an attribute of ServiceCategory.
+FR-008 [Functional]: The system shall record createdAt as an attribute of ServiceRequest.
+FR-009 [Functional]: The system shall record customerId as an attribute of Customer.
+FR-010 [Functional]: The system shall record description as an attribute of ServiceRequest.
+FR-011 [Functional]: The system shall record fullName as an attribute of Customer.
+FR-012 [Functional]: The system shall record name as an attribute of ServiceCategory.
+FR-013 [Functional]: The system shall record requestId as an attribute of ServiceRequest.
+FR-014 [Functional]: The system shall record status as an attribute of ServiceRequest.
+FR-015 [Functional]: The system shall record updatedAt as an attribute of ServiceRequest.
+FR-016 [Functional]: The system shall maintain the relationship assignedTo between ServiceRequest and ServiceAgent.
+FR-017 [Functional]: The system shall maintain the relationship classifiedAs between ServiceRequest and ServiceCategory.
+FR-018 [Functional]: The system shall maintain the relationship submittedBy between ServiceRequest and Customer.

@@ -1,0 +1,96 @@
+{
+  "dataset_id": "DS2",
+  "domain": "Service Governance (SLA & Priority)",
+  "entities": [
+    {
+      "name": "Customer",
+      "attributes": [
+        {"name": "customerId", "type": "string"},
+        {"name": "fullName", "type": "string"},
+        {"name": "email", "type": "string"}
+      ]
+    },
+    {
+      "name": "ServiceAgent",
+      "attributes": [
+        {"name": "agentId", "type": "string"},
+        {"name": "availabilityStatus", "type": "string"}
+      ]
+    },
+    {
+      "name": "ServiceCategory",
+      "attributes": [
+        {"name": "categoryId", "type": "string"},
+        {"name": "name", "type": "string"}
+      ]
+    },
+    {
+      "name": "SLA",
+      "attributes": [
+        {"name": "slaId", "type": "string"},
+        {"name": "resolutionTimeHours", "type": "integer"}
+      ]
+    },
+    {
+      "name": "PriorityLevel",
+      "attributes": [
+        {"name": "priorityCode", "type": "string"},
+        {"name": "priorityRank", "type": "integer"}
+      ]
+    },
+    {
+      "name": "ServiceRequest",
+      "attributes": [
+        {"name": "requestId", "type": "string"},
+        {"name": "createdAt", "type": "dateTime"},
+        {"name": "deadlineAt", "type": "dateTime"},
+        {"name": "status", "type": "string"},
+        {"name": "description", "type": "string"}
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "name": "submittedBy",
+      "from": "ServiceRequest",
+      "to": "Customer",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "assignedTo",
+      "from": "ServiceRequest",
+      "to": "ServiceAgent",
+      "cardinality_from": "0..1",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "classifiedAs",
+      "from": "ServiceRequest",
+      "to": "ServiceCategory",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "governedBySLA",
+      "from": "ServiceRequest",
+      "to": "SLA",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "hasPriority",
+      "from": "ServiceRequest",
+      "to": "PriorityLevel",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C1",
+      "applies_to": "ServiceRequest",
+      "statement": "A ServiceRequest shall have exactly one PriorityLevel and exactly one governing SLA."
+    }
+  ]
+}

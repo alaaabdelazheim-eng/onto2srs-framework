@@ -1,0 +1,4 @@
+Rule-Based Functional Requirements
+
+FR-017 [Functional]: The system shall route each ServiceRequest to exactly one Department.  (Rule: RW_DEPARTMENT_ROUTING)  (Rule: RW_DEPARTMENT_ROUTING)
+FR-018 [Functional]: The system shall support defining one or more approval steps for a ServiceRequest when required.  (Rule: RW_APPROVAL_WORKFLOW)  (Rule: RW_APPROVAL_WORKFLOW)

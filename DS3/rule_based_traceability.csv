@@ -1,0 +1,3 @@
+requirement_id,rule,source
+FR-017,RW_DEPARTMENT_ROUTING,OWL:ObjectProperty:routedTo
+FR-018,RW_APPROVAL_WORKFLOW,OWL:ObjectProperty:requiresApproval

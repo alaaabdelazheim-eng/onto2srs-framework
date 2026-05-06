@@ -1,0 +1,3 @@
+requirement_id,rule,source
+FR-028,RG_SLA_ASSOCIATION,OWL:ObjectProperty:governedBySLA
+FR-029,RG_PRIORITY_ASSIGNMENT,OWL:ObjectProperty:hasPriority

@@ -1,0 +1,4 @@
+Rule-Based Functional Requirements
+
+FR-015 [Functional]: The system shall capture at least one required Skill for each ServiceRequest.  (Rule: RR_REQUIRED_SKILLS)  (Rule: RR_REQUIRED_SKILLS)
+FR-016 [Functional]: The system shall maintain the Skill profile for each ServiceAgent.  (Rule: RR_AGENT_SKILLS)  (Rule: RR_AGENT_SKILLS)

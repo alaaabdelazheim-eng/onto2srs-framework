@@ -1,0 +1,302 @@
+[
+  {
+    "dataset": "DS1",
+    "run": 1,
+    "match_reference": true,
+    "details": "Reference run"
+  },
+  {
+    "dataset": "DS1",
+    "run": 2,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS1",
+    "run": 3,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS1",
+    "run": 4,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS1",
+    "run": 5,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS1",
+    "run": 6,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS1",
+    "run": 7,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS1",
+    "run": 8,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS1",
+    "run": 9,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS1",
+    "run": 10,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 1,
+    "match_reference": true,
+    "details": "Reference run"
+  },
+  {
+    "dataset": "DS2",
+    "run": 2,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 3,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 4,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 5,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 6,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 7,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 8,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 9,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS2",
+    "run": 10,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 1,
+    "match_reference": true,
+    "details": "Reference run"
+  },
+  {
+    "dataset": "DS3",
+    "run": 2,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 3,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 4,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 5,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 6,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 7,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 8,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 9,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS3",
+    "run": 10,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 1,
+    "match_reference": true,
+    "details": "Reference run"
+  },
+  {
+    "dataset": "DS4",
+    "run": 2,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 3,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 4,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 5,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 6,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 7,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 8,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 9,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS4",
+    "run": 10,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 1,
+    "match_reference": true,
+    "details": "Reference run"
+  },
+  {
+    "dataset": "DS5",
+    "run": 2,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 3,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 4,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 5,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 6,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 7,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 8,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 9,
+    "match_reference": true,
+    "details": "Exact logical match"
+  },
+  {
+    "dataset": "DS5",
+    "run": 10,
+    "match_reference": true,
+    "details": "Exact logical match"
+  }
+]

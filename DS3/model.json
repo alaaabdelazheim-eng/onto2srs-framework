@@ -1,0 +1,129 @@
+{
+  "dataset_id": "DS3",
+  "domain": "Service Governance (Workflow & Department Routing)",
+  "entities": [
+    {
+      "name": "Customer",
+      "attributes": [
+        { "name": "customerId", "type": "string" },
+        { "name": "fullName", "type": "string" },
+        { "name": "email", "type": "string" }
+      ]
+    },
+    {
+      "name": "ServiceAgent",
+      "attributes": [
+        { "name": "agentId", "type": "string" },
+        { "name": "fullName", "type": "string" },
+        { "name": "availabilityStatus", "type": "string" }
+      ]
+    },
+    {
+      "name": "Department",
+      "attributes": [
+        { "name": "departmentId", "type": "string" },
+        { "name": "name", "type": "string" }
+      ]
+    },
+    {
+      "name": "ServiceRequest",
+      "attributes": [
+        { "name": "requestId", "type": "string" },
+        { "name": "createdAt", "type": "datetime" },
+        { "name": "description", "type": "string" },
+        { "name": "status", "type": "string" }
+      ]
+    },
+    {
+      "name": "SLA",
+      "attributes": [
+        { "name": "slaId", "type": "string" },
+        { "name": "resolutionTimeHours", "type": "integer" }
+      ]
+    },
+    {
+      "name": "PriorityLevel",
+      "attributes": [
+        { "name": "priorityCode", "type": "string" },
+        { "name": "priorityRank", "type": "integer" }
+      ]
+    },
+    {
+      "name": "ApprovalStep",
+      "attributes": [
+        { "name": "stepId", "type": "string" },
+        { "name": "stepOrder", "type": "integer" },
+        { "name": "decision", "type": "string" },
+        { "name": "decidedAt", "type": "datetime" }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "name": "submittedBy",
+      "from": "ServiceRequest",
+      "to": "Customer",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "assignedTo",
+      "from": "ServiceRequest",
+      "to": "ServiceAgent",
+      "cardinality_from": "0..1",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "routedTo",
+      "from": "ServiceRequest",
+      "to": "Department",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "governedBySLA",
+      "from": "ServiceRequest",
+      "to": "SLA",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "hasPriority",
+      "from": "ServiceRequest",
+      "to": "PriorityLevel",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "requiresApproval",
+      "from": "ServiceRequest",
+      "to": "ApprovalStep",
+      "cardinality_from": "0..*",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "performedBy",
+      "from": "ApprovalStep",
+      "to": "ServiceAgent",
+      "cardinality_from": "1",
+      "cardinality_to": "0..*"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C1",
+      "applies_to": "ServiceRequest",
+      "statement": "Each ServiceRequest shall be routed to exactly one Department."
+    },
+    {
+      "id": "C2",
+      "applies_to": "ServiceRequest",
+      "statement": "Each ServiceRequest shall have exactly one PriorityLevel and exactly one SLA."
+    },
+    {
+      "id": "C3",
+      "applies_to": "ApprovalStep",
+      "statement": "ApprovalStep shall be ordered using stepOrder and applied sequentially for the same ServiceRequest."
+    }
+  ]
+}

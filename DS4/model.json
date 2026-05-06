@@ -1,0 +1,131 @@
+{
+  "dataset_id": "DS4",
+  "domain": "Service Governance (Skills & Resource Allocation)",
+  "entities": [
+    {
+      "name": "Customer",
+      "attributes": [
+        { "name": "customerId", "type": "string" },
+        { "name": "fullName", "type": "string" }
+      ]
+    },
+    {
+      "name": "ServiceAgent",
+      "attributes": [
+        { "name": "agentId", "type": "string" },
+        { "name": "availabilityStatus", "type": "string" }
+      ]
+    },
+    {
+      "name": "ServiceRequest",
+      "attributes": [
+        { "name": "requestId", "type": "string" },
+        { "name": "createdAt", "type": "datetime" },
+        { "name": "description", "type": "string" },
+        { "name": "status", "type": "string" }
+      ]
+    },
+    {
+      "name": "SLA",
+      "attributes": [
+        { "name": "slaId", "type": "string" },
+        { "name": "resolutionTimeHours", "type": "integer" }
+      ]
+    },
+    {
+      "name": "PriorityLevel",
+      "attributes": [
+        { "name": "priorityCode", "type": "string" },
+        { "name": "priorityRank", "type": "integer" }
+      ]
+    },
+    {
+      "name": "Skill",
+      "attributes": [
+        { "name": "skillId", "type": "string" },
+        { "name": "name", "type": "string" }
+      ]
+    },
+    {
+      "name": "Resource",
+      "attributes": [
+        { "name": "resourceId", "type": "string" },
+        { "name": "type", "type": "string" },
+        { "name": "capacity", "type": "integer" }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "name": "submittedBy",
+      "from": "ServiceRequest",
+      "to": "Customer",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "assignedTo",
+      "from": "ServiceRequest",
+      "to": "ServiceAgent",
+      "cardinality_from": "0..1",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "governedBySLA",
+      "from": "ServiceRequest",
+      "to": "SLA",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "hasPriority",
+      "from": "ServiceRequest",
+      "to": "PriorityLevel",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "requiresSkill",
+      "from": "ServiceRequest",
+      "to": "Skill",
+      "cardinality_from": "1..*",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "hasSkill",
+      "from": "ServiceAgent",
+      "to": "Skill",
+      "cardinality_from": "1..*",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "allocatedResource",
+      "from": "ServiceRequest",
+      "to": "Resource",
+      "cardinality_from": "0..*",
+      "cardinality_to": "0..*"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C1",
+      "applies_to": "ServiceRequest",
+      "statement": "Each ServiceRequest shall require at least one Skill."
+    },
+    {
+      "id": "C2",
+      "applies_to": "ServiceAgent",
+      "statement": "Each ServiceAgent shall have at least one Skill."
+    },
+    {
+      "id": "C3",
+      "applies_to": "ServiceRequest",
+      "statement": "An assigned ServiceAgent shall possess all required skills of the ServiceRequest."
+    },
+    {
+      "id": "C4",
+      "applies_to": "Resource",
+      "statement": "Allocated resources shall not exceed their capacity constraints."
+    }
+  ]
+}

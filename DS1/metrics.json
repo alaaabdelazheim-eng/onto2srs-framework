@@ -1,0 +1,12 @@
+{
+  "dataset_id": "DS1",
+  "domain": "Service Request Management",
+  "timestamp": "2026-03-09T14:12:57.166773+00:00",
+  "requirements_count": 18,
+  "trace_links_count": 18,
+  "rule_based_count": 0,
+  "baseline_count": 18,
+  "system_ontology_file": "F:\\onto2srs\\outputs\\DS1\\ontology.owl",
+  "merged_ontology_file": "F:\\onto2srs\\outputs\\DS1\\merged.owl",
+  "dataset_folder": "F:\\onto2srs\\datasets\\DS1"
+}

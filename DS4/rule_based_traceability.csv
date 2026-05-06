@@ -1,0 +1,3 @@
+requirement_id,rule,source
+FR-015,RR_REQUIRED_SKILLS,OWL:ObjectProperty:requiresSkill
+FR-016,RR_AGENT_SKILLS,OWL:ObjectProperty:hasSkill

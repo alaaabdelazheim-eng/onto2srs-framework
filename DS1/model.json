@@ -1,0 +1,146 @@
+{
+  "dataset_id": "DS1",
+  "domain": "Service Request Management",
+  "actors": [
+    {"name": "Customer"},
+    {"name": "Administrator"},
+    {"name": "ServiceAgent"}
+  ],
+  "entities": [
+    {
+      "name": "Customer",
+      "stereotype": "kind",
+      "attributes": [
+        {"name": "customerId", "type": "string"},
+        {"name": "fullName", "type": "string"}
+      ]
+    },
+    {
+      "name": "ServiceAgent",
+      "stereotype": "role",
+      "attributes": [
+        {"name": "agentId", "type": "string"},
+        {"name": "availabilityStatus", "type": "string"}
+      ]
+    },
+    {
+      "name": "ServiceCategory",
+      "stereotype": "kind",
+      "attributes": [
+        {"name": "categoryId", "type": "string"},
+        {"name": "name", "type": "string"}
+      ]
+    },
+    {
+      "name": "ServiceRequest",
+      "stereotype": "kind",
+      "attributes": [
+        {"name": "requestId", "type": "string"},
+        {"name": "description", "type": "string"},
+        {"name": "createdAt", "type": "datetime"},
+        {"name": "updatedAt", "type": "datetime"},
+        {"name": "status", "type": "RequestStatus"}
+      ]
+    }
+  ],
+  "enums": [
+    {"name": "RequestStatus", "literals": ["Draft", "Submitted", "Assigned", "InProgress", "Resolved", "Closed"]}
+  ],
+  "relations": [
+    {"name": "submittedBy", "type": "association", "from": "ServiceRequest", "to": "Customer", "cardinality_from": "1", "cardinality_to": "1"},
+    {"name": "classifiedAs", "type": "association", "from": "ServiceRequest", "to": "ServiceCategory", "cardinality_from": "1", "cardinality_to": "1"},
+    {"name": "assignedTo", "type": "association", "from": "ServiceRequest", "to": "ServiceAgent", "cardinality_from": "0..1", "cardinality_to": "0..*"}
+  ],
+  "state_machine": {
+    "entity": "ServiceRequest",
+    "initial_state": "Draft",
+    "transitions": [
+      {"name": "Submit", "from": "Draft", "to": "Submitted", "actor": "Customer", "condition": "description is provided AND classifiedAs is selected"},
+      {"name": "Assign", "from": "Submitted", "to": "Assigned", "actor": "Administrator", "condition": "a ServiceAgent is selected"},
+      {"name": "StartWork", "from": "Assigned", "to": "InProgress", "actor": "ServiceAgent", "condition": "request is assignedTo that ServiceAgent"},
+      {"name": "Resolve", "from": "InProgress", "to": "Resolved", "actor": "ServiceAgent", "condition": "work is completed"},
+      {"name": "Close", "from": "Resolved", "to": "Closed", "actor": "Administrator", "condition": "resolution is confirmed"}
+    ],
+    "forbidden_transitions": [
+      {"from": "Submitted", "to": "Resolved"},
+      {"from": "Draft", "to": "Closed"}
+    ]
+  },
+  "use_cases": [
+    {
+      "id": "UC1",
+      "name": "Submit Service Request",
+      "primary_actor": "Customer",
+      "goal": "Create a new service request and submit it for processing.",
+      "preconditions": ["Customer is registered and authenticated."],
+      "main_flow": [
+        "Customer opens the request creation form.",
+        "Customer enters request description.",
+        "Customer selects a service category.",
+        "System validates required fields.",
+        "System creates a ServiceRequest and sets status to Submitted.",
+        "System generates a unique requestId."
+      ],
+      "postconditions": ["A new ServiceRequest exists with status Submitted."]
+    },
+    {
+      "id": "UC2",
+      "name": "Assign Service Request",
+      "primary_actor": "Administrator",
+      "goal": "Assign a submitted request to a service agent.",
+      "preconditions": ["ServiceRequest status is Submitted."],
+      "main_flow": [
+        "Administrator selects an unassigned request.",
+        "Administrator selects a ServiceAgent.",
+        "System links ServiceRequest to ServiceAgent via assignedTo.",
+        "System sets status to Assigned."
+      ],
+      "postconditions": ["ServiceRequest is assigned and status is Assigned."]
+    },
+    {
+      "id": "UC3",
+      "name": "Update Request Status",
+      "primary_actor": "ServiceAgent",
+      "goal": "Progress a request through processing states.",
+      "preconditions": ["ServiceRequest is assigned to the ServiceAgent."],
+      "main_flow": [
+        "ServiceAgent sets status to InProgress.",
+        "ServiceAgent completes work and sets status to Resolved.",
+        "System records updatedAt for each status change."
+      ],
+      "postconditions": ["ServiceRequest status reflects the latest processing stage."]
+    },
+    {
+      "id": "UC4",
+      "name": "Close Service Request",
+      "primary_actor": "Administrator",
+      "goal": "Close a resolved request.",
+      "preconditions": ["ServiceRequest status is Resolved."],
+      "main_flow": [
+        "Administrator reviews the resolution.",
+        "Administrator confirms closure.",
+        "System sets status to Closed."
+      ],
+      "postconditions": ["ServiceRequest status is Closed and becomes read-only."]
+    },
+    {
+      "id": "UC5",
+      "name": "Track Service Request",
+      "primary_actor": "Customer",
+      "goal": "View request status and details.",
+      "preconditions": ["ServiceRequest is submittedBy the Customer."],
+      "main_flow": [
+        "Customer opens the list of own requests.",
+        "Customer selects a request.",
+        "System displays current status and key details."
+      ],
+      "postconditions": ["Customer views request information without modifications."]
+    }
+  ],
+  "constraints": [
+    {"id": "C1", "type": "cardinality", "statement": "Each ServiceRequest shall be submitted by exactly one Customer.", "applies_to": "submittedBy"},
+    {"id": "C2", "type": "cardinality", "statement": "Each ServiceRequest shall be classified as exactly one ServiceCategory.", "applies_to": "classifiedAs"},
+    {"id": "C3", "type": "state", "statement": "A ServiceRequest shall not transition directly from Submitted to Resolved.", "applies_to": "state_machine.forbidden_transitions"},
+    {"id": "C4", "type": "state", "statement": "A ServiceRequest shall not transition directly from Draft to Closed.", "applies_to": "state_machine.forbidden_transitions"}
+  ]
+}

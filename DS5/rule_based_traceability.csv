@@ -1,0 +1,5 @@
+requirement_id,rule,source
+FR-030,RC_COMPLIANCE_LINKING,OWL:ObjectProperty:mustComplyWith
+FR-031,RA_AUDIT_TRAIL_PER_REQUEST,OWL:ObjectProperty:hasAuditTrail
+FR-032,RA_AUDIT_EVENT_RECORDING,OWL:ObjectProperty:recordsEvent
+FR-033,RE_ESCALATION_TRIGGER,OWL:ObjectProperty:triggersEscalation

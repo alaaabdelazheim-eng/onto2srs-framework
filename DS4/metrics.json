@@ -1,0 +1,12 @@
+{
+  "dataset_id": "DS4",
+  "domain": "Service Governance (Skills & Resource Allocation)",
+  "timestamp": "2026-03-09T14:13:02.339385+00:00",
+  "requirements_count": 33,
+  "trace_links_count": 33,
+  "rule_based_count": 2,
+  "baseline_count": 31,
+  "system_ontology_file": "F:\\onto2srs\\outputs\\DS4\\ontology.owl",
+  "merged_ontology_file": "F:\\onto2srs\\outputs\\DS4\\merged.owl",
+  "dataset_folder": "F:\\onto2srs\\datasets\\DS4"
+}

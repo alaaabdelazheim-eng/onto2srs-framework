@@ -1,0 +1,6 @@
+Rule-Based Functional Requirements
+
+FR-030 [Functional]: The system shall ensure each ServiceRequest is linked to at least one ComplianceRule.  (Rule: RC_COMPLIANCE_LINKING)  (Rule: RC_COMPLIANCE_LINKING)
+FR-031 [Functional]: The system shall maintain an AuditTrail for each ServiceRequest.  (Rule: RA_AUDIT_TRAIL_PER_REQUEST)  (Rule: RA_AUDIT_TRAIL_PER_REQUEST)
+FR-032 [Functional]: The system shall record one or more AuditEvents within each AuditTrail.  (Rule: RA_AUDIT_EVENT_RECORDING)  (Rule: RA_AUDIT_EVENT_RECORDING)
+FR-033 [Functional]: The system shall generate EscalationEvents for ServiceRequests when escalation conditions are met.  (Rule: RE_ESCALATION_TRIGGER)  (Rule: RE_ESCALATION_TRIGGER)

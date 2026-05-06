@@ -1,0 +1,502 @@
+[
+  {
+    "run": 1,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 2,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 3,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 4,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 5,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 6,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 7,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 8,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 9,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 10,
+    "dataset": "DS1",
+    "requirements_count": 18,
+    "baseline_count": 18,
+    "rule_based_count": 0,
+    "trace_links_count": 18,
+    "generated_srs_hash": "50f2d2782ea115ef2da7eb2fa23a7b4d78739a6cfaac5d79ca866bac04d3785a",
+    "traceability_hash": "fd9d950d2e73d9d127db3309273980b9a5d7e92ae774f2f44e57fe205ccc8efc"
+  },
+  {
+    "run": 1,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 2,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 3,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 4,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 5,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 6,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 7,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 8,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 9,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 10,
+    "dataset": "DS2",
+    "requirements_count": 30,
+    "baseline_count": 27,
+    "rule_based_count": 3,
+    "trace_links_count": 30,
+    "generated_srs_hash": "94a40c30b377a28e458b6c5c824c56e310e6d6ae231dbe5368ea2aff08112832",
+    "traceability_hash": "3228a4276a07fb541ded030b6502e949cee4a3423c754a2a37d3997a61545fe0"
+  },
+  {
+    "run": 1,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 2,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 3,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 4,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 5,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 6,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 7,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 8,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 9,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 10,
+    "dataset": "DS3",
+    "requirements_count": 35,
+    "baseline_count": 33,
+    "rule_based_count": 2,
+    "trace_links_count": 35,
+    "generated_srs_hash": "71b21d24ba8a1adda6283aff8e79775c1f8d3960e974fb8be146c04a1eff106a",
+    "traceability_hash": "252061f3001f6b5e3964073e397ba7bcddc0b8c32558c89bde15106d5cf9505b"
+  },
+  {
+    "run": 1,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 2,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 3,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 4,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 5,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 6,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 7,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 8,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 9,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 10,
+    "dataset": "DS4",
+    "requirements_count": 33,
+    "baseline_count": 31,
+    "rule_based_count": 2,
+    "trace_links_count": 33,
+    "generated_srs_hash": "f7a14a727590b436c4315f6ec7632810d409dd9124678ffb151953381b1ad4b3",
+    "traceability_hash": "27db3e8d5d7e11522a0c4e9736d5144feb27629a3304e01d9aa25eceed64161c"
+  },
+  {
+    "run": 1,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 2,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 3,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 4,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 5,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 6,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 7,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 8,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 9,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  },
+  {
+    "run": 10,
+    "dataset": "DS5",
+    "requirements_count": 54,
+    "baseline_count": 47,
+    "rule_based_count": 7,
+    "trace_links_count": 54,
+    "generated_srs_hash": "54b764b3cc22176149545afcefc56dc7c1525ded6ad9bd216125111d4e61f6db",
+    "traceability_hash": "7b364ab5509ddba484fe36314a591f8700c414c025fe9c4f181ccedf391fa8b9"
+  }
+]

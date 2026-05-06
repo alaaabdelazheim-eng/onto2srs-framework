@@ -1,0 +1,274 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://example.org/onto2srs/DS3"
+         xmlns="http://example.org/onto2srs/DS3#">
+
+<owl:Ontology rdf:about="http://example.org/onto2srs/DS3">
+  <owl:imports rdf:resource="http://example.org/domain_ontology.owl"/>
+</owl:Ontology>
+
+<owl:ObjectProperty rdf:about="#submittedBy">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:range rdf:resource="#Customer"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_from:1</rdfs:comment>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_to:1</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#assignedTo">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:range rdf:resource="#ServiceAgent"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_from:0..1</rdfs:comment>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_to:0..*</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#routedTo">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:range rdf:resource="#Department"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_from:1</rdfs:comment>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_to:1</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#governedBySLA">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:range rdf:resource="#SLA"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_from:1</rdfs:comment>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_to:1</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasPriority">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:range rdf:resource="#PriorityLevel"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_from:1</rdfs:comment>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_to:1</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#requiresApproval">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:range rdf:resource="#ApprovalStep"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_from:0..*</rdfs:comment>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_to:1</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#performedBy">
+  <rdfs:domain rdf:resource="#ApprovalStep"/>
+  <rdfs:range rdf:resource="#ServiceAgent"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_from:1</rdfs:comment>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardinality_to:0..*</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#customerId">
+  <rdfs:domain rdf:resource="#Customer"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#fullName">
+  <rdfs:domain rdf:resource="#Customer"/>
+  <rdfs:domain rdf:resource="#ServiceAgent"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#email">
+  <rdfs:domain rdf:resource="#Customer"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#agentId">
+  <rdfs:domain rdf:resource="#ServiceAgent"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#availabilityStatus">
+  <rdfs:domain rdf:resource="#ServiceAgent"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#departmentId">
+  <rdfs:domain rdf:resource="#Department"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#name">
+  <rdfs:domain rdf:resource="#Department"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#requestId">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#createdAt">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:datetime</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#description">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#status">
+  <rdfs:domain rdf:resource="#ServiceRequest"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#slaId">
+  <rdfs:domain rdf:resource="#SLA"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#resolutionTimeHours">
+  <rdfs:domain rdf:resource="#SLA"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:integer</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#priorityCode">
+  <rdfs:domain rdf:resource="#PriorityLevel"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#priorityRank">
+  <rdfs:domain rdf:resource="#PriorityLevel"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:integer</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#stepId">
+  <rdfs:domain rdf:resource="#ApprovalStep"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#stepOrder">
+  <rdfs:domain rdf:resource="#ApprovalStep"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:integer</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#decision">
+  <rdfs:domain rdf:resource="#ApprovalStep"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:string</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#decidedAt">
+  <rdfs:domain rdf:resource="#ApprovalStep"/>
+  <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">declared_type:datetime</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#Customer">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <owl:equivalentClass rdf:resource="#Customer"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ServiceAgent">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Department">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ServiceRequest">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#submittedBy"/>
+      <owl:onClass rdf:resource="#Customer"/>
+      <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#submittedBy"/>
+      <owl:onClass rdf:resource="#Customer"/>
+      <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#assignedTo"/>
+      <owl:onClass rdf:resource="#ServiceAgent"/>
+      <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#routedTo"/>
+      <owl:onClass rdf:resource="#Department"/>
+      <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#routedTo"/>
+      <owl:onClass rdf:resource="#Department"/>
+      <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#governedBySLA"/>
+      <owl:onClass rdf:resource="#SLA"/>
+      <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#governedBySLA"/>
+      <owl:onClass rdf:resource="#SLA"/>
+      <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasPriority"/>
+      <owl:onClass rdf:resource="#PriorityLevel"/>
+      <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasPriority"/>
+      <owl:onClass rdf:resource="#PriorityLevel"/>
+      <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <owl:equivalentClass rdf:resource="#ServiceRequest"/>
+</owl:Class>
+
+<owl:Class rdf:about="#SLA">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <owl:equivalentClass rdf:resource="#SLA"/>
+</owl:Class>
+
+<owl:Class rdf:about="#PriorityLevel">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <owl:equivalentClass rdf:resource="#PriorityLevel"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ApprovalStep">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#performedBy"/>
+      <owl:onClass rdf:resource="#ServiceAgent"/>
+      <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#performedBy"/>
+      <owl:onClass rdf:resource="#ServiceAgent"/>
+      <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+</owl:Class>
+
+
+</rdf:RDF>

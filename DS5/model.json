@@ -1,0 +1,184 @@
+{
+  "dataset_id": "DS5",
+  "domain": "Service Governance (Composite: Compliance, Audit, Escalation)",
+  "entities": [
+    {
+      "name": "Customer",
+      "attributes": [
+        { "name": "customerId", "type": "string" },
+        { "name": "fullName", "type": "string" },
+        { "name": "email", "type": "string" }
+      ]
+    },
+    {
+      "name": "ServiceAgent",
+      "attributes": [
+        { "name": "agentId", "type": "string" },
+        { "name": "fullName", "type": "string" },
+        { "name": "availabilityStatus", "type": "string" }
+      ]
+    },
+    {
+      "name": "ServiceRequest",
+      "attributes": [
+        { "name": "requestId", "type": "string" },
+        { "name": "createdAt", "type": "datetime" },
+        { "name": "description", "type": "string" },
+        { "name": "status", "type": "string" },
+        { "name": "deadlineAt", "type": "datetime" }
+      ]
+    },
+    {
+      "name": "SLA",
+      "attributes": [
+        { "name": "slaId", "type": "string" },
+        { "name": "resolutionTimeHours", "type": "integer" }
+      ]
+    },
+    {
+      "name": "PriorityLevel",
+      "attributes": [
+        { "name": "priorityCode", "type": "string" },
+        { "name": "priorityRank", "type": "integer" }
+      ]
+    },
+    {
+      "name": "ComplianceRule",
+      "attributes": [
+        { "name": "ruleId", "type": "string" },
+        { "name": "title", "type": "string" },
+        { "name": "statement", "type": "string" }
+      ]
+    },
+    {
+      "name": "AuditTrail",
+      "attributes": [
+        { "name": "auditId", "type": "string" }
+      ]
+    },
+    {
+      "name": "AuditEvent",
+      "attributes": [
+        { "name": "eventId", "type": "string" },
+        { "name": "eventType", "type": "string" },
+        { "name": "timestamp", "type": "datetime" }
+      ]
+    },
+    {
+      "name": "EscalationPolicy",
+      "attributes": [
+        { "name": "policyId", "type": "string" },
+        { "name": "policyName", "type": "string" }
+      ]
+    },
+    {
+      "name": "EscalationEvent",
+      "attributes": [
+        { "name": "escalationId", "type": "string" },
+        { "name": "reason", "type": "string" },
+        { "name": "triggeredAt", "type": "datetime" }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "name": "submittedBy",
+      "from": "ServiceRequest",
+      "to": "Customer",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "assignedTo",
+      "from": "ServiceRequest",
+      "to": "ServiceAgent",
+      "cardinality_from": "0..1",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "governedBySLA",
+      "from": "ServiceRequest",
+      "to": "SLA",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "hasPriority",
+      "from": "ServiceRequest",
+      "to": "PriorityLevel",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "mustComplyWith",
+      "from": "ServiceRequest",
+      "to": "ComplianceRule",
+      "cardinality_from": "1..*",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "hasAuditTrail",
+      "from": "ServiceRequest",
+      "to": "AuditTrail",
+      "cardinality_from": "1",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "recordsEvent",
+      "from": "AuditTrail",
+      "to": "AuditEvent",
+      "cardinality_from": "1..*",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "performedBy",
+      "from": "AuditEvent",
+      "to": "ServiceAgent",
+      "cardinality_from": "0..1",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "triggeredBy",
+      "from": "EscalationEvent",
+      "to": "ServiceRequest",
+      "cardinality_from": "1",
+      "cardinality_to": "0..*"
+    },
+    {
+      "name": "triggersEscalation",
+      "from": "ServiceRequest",
+      "to": "EscalationEvent",
+      "cardinality_from": "0..*",
+      "cardinality_to": "1"
+    },
+    {
+      "name": "appliesPolicy",
+      "from": "SLA",
+      "to": "EscalationPolicy",
+      "cardinality_from": "0..1",
+      "cardinality_to": "0..*"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C1",
+      "applies_to": "ServiceRequest",
+      "statement": "Each ServiceRequest shall have exactly one AuditTrail and it shall record audit events for key lifecycle actions."
+    },
+    {
+      "id": "C2",
+      "applies_to": "ServiceRequest",
+      "statement": "Each ServiceRequest shall comply with at least one ComplianceRule."
+    },
+    {
+      "id": "C3",
+      "applies_to": "AuditEvent",
+      "statement": "AuditEvent shall be timestamped and optionally linked to the ServiceAgent that performed the action."
+    },
+    {
+      "id": "C4",
+      "applies_to": "ServiceRequest",
+      "statement": "If the deadline is exceeded, an EscalationEvent shall be generated according to the applicable EscalationPolicy."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+dataset,run,match_reference,details
+DS1,1,True,Reference run
+DS1,2,True,Exact logical match
+DS1,3,True,Exact logical match
+DS1,4,True,Exact logical match
+DS1,5,True,Exact logical match
+DS1,6,True,Exact logical match
+DS1,7,True,Exact logical match
+DS1,8,True,Exact logical match
+DS1,9,True,Exact logical match
+DS1,10,True,Exact logical match
+DS2,1,True,Reference run
+DS2,2,True,Exact logical match
+DS2,3,True,Exact logical match
+DS2,4,True,Exact logical match
+DS2,5,True,Exact logical match
+DS2,6,True,Exact logical match
+DS2,7,True,Exact logical match
+DS2,8,True,Exact logical match
+DS2,9,True,Exact logical match
+DS2,10,True,Exact logical match
+DS3,1,True,Reference run
+DS3,2,True,Exact logical match
+DS3,3,True,Exact logical match
+DS3,4,True,Exact logical match
+DS3,5,True,Exact logical match
+DS3,6,True,Exact logical match
+DS3,7,True,Exact logical match
+DS3,8,True,Exact logical match
+DS3,9,True,Exact logical match
+DS3,10,True,Exact logical match
+DS4,1,True,Reference run
+DS4,2,True,Exact logical match
+DS4,3,True,Exact logical match
+DS4,4,True,Exact logical match
+DS4,5,True,Exact logical match
+DS4,6,True,Exact logical match
+DS4,7,True,Exact logical match
+DS4,8,True,Exact logical match
+DS4,9,True,Exact logical match
+DS4,10,True,Exact logical match
+DS5,1,True,Reference run
+DS5,2,True,Exact logical match
+DS5,3,True,Exact logical match
+DS5,4,True,Exact logical match
+DS5,5,True,Exact logical match
+DS5,6,True,Exact logical match
+DS5,7,True,Exact logical match
+DS5,8,True,Exact logical match
+DS5,9,True,Exact logical match
+DS5,10,True,Exact logical match

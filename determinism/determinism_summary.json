@@ -1,0 +1,11 @@
+{
+  "runs_per_dataset": 10,
+  "datasets": [
+    "DS1",
+    "DS2",
+    "DS3",
+    "DS4",
+    "DS5"
+  ],
+  "overall_exact_logical_match": true
+}
